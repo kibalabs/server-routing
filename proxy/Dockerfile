@@ -1,3 +1,3 @@
-FROM nginxproxy/nginx-proxy:1.11.6
+FROM nginxproxy/nginx-proxy:1.11.8
 
 COPY custom.conf /etc/nginx/conf.d/custom.conf

@@ -1,1 +1,1 @@
-FROM nginxproxy/acme-companion:2.8.2
+FROM nginxproxy/acme-companion:2.8.3
